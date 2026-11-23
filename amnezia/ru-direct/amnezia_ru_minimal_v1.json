@@ -166,5 +166,9 @@
   {
     "hostname": "192.168.1.0/24",
     "ip": ""
+  },
+  {
+    "hostname": "ois.mephi.ru",
+    "ip": ""
   }
 ]
